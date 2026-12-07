@@ -161,7 +161,7 @@ make run            # runs all docker containers and starts a
                     # local web server http://localhost:9357/
 ```
 
-4. Login at http://localhost:9357/login/ with user `admin@example.com` and
+1. Login at <http://localhost:9357/login/> with user `admin@example.com` and
    password `smarter`.
 
 See these onboarding videos:
@@ -225,3 +225,5 @@ for this project.
 ## Contributing
 
 Please see the [CONTRIBUTING](https://docs.smarter.sh/smarter-framework/guides/contributing.html).
+
+
